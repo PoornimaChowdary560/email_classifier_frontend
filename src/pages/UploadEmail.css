@@ -1,0 +1,144 @@
+/* ================= PAGE ================= */
+
+.upload-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top right, #1e3a8a, #020617);
+  padding: 32px;
+  color: #e5e7eb;
+}
+
+/* ================= CARD ================= */
+
+.upload-card {
+  width: 100%;
+  max-width: 620px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.upload-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.upload-subtitle {
+  font-size: 14px;
+  color: #c7d2fe;
+  margin-bottom: 28px;
+}
+
+/* ================= FORM ================= */
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.upload-form input,
+.upload-form textarea {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #e5e7eb;
+  resize: vertical;
+}
+
+.upload-form input::placeholder,
+.upload-form textarea::placeholder {
+  color: #9ca3af;
+}
+
+.upload-form input:focus,
+.upload-form textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* ================= BUTTON ================= */
+
+.upload-form button {
+  margin-top: 10px;
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.upload-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ================= MESSAGE ================= */
+
+.upload-message {
+  margin-top: 20px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+
+
+@media (max-width: 640px) {
+  .upload-page {
+    padding: 20px;
+  }
+
+  .upload-card {
+    padding: 24px 20px;
+    border-radius: 16px;
+  }
+
+  .upload-card h2 {
+    font-size: 20px;
+  }
+
+  .upload-subtitle {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .upload-form input,
+  .upload-form textarea {
+    font-size: 13px;
+    padding: 11px 12px;
+  }
+
+  .upload-form button {
+    padding: 11px;
+    font-size: 14px;
+  }
+
+  .upload-message {
+    font-size: 13px;
+  }
+}
+
+
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  .upload-page {
+    padding: 28px;
+  }
+
+  .upload-card {
+    max-width: 560px;
+    padding: 30px;
+  }
+}

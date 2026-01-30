@@ -1,0 +1,146 @@
+/* ================= PAGE ================= */
+
+.reports-page {
+  min-height: 100vh;
+  padding: 32px 48px;
+  background: radial-gradient(circle at top right, #1e3a8a, #020617);
+  color: #e5e7eb;
+}
+
+.reports-page h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #c7d2fe;
+  margin-bottom: 36px;
+}
+
+/* ================= GRID ================= */
+
+.reports-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+/* ================= CARDS ================= */
+
+.report-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.report-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.report-card.wide {
+  overflow-x: auto;
+}
+
+/* ================= DOWNLOAD ================= */
+
+.download-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.download-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.download-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.download-actions a {
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #ffffff;
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+}
+
+.download-actions a:hover {
+  opacity: 0.9;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+  .reports-page {
+    padding: 24px;
+  }
+
+  .reports-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+@media (max-width: 640px) {
+  .reports-page {
+    padding: 20px;
+  }
+
+  .reports-page h2 {
+    font-size: 22px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    margin-bottom: 28px;
+  }
+
+  .report-card,
+  .download-card {
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .download-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .download-actions a {
+    text-align: center;
+    width: 100%;
+  }
+}
+
+
+
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  .reports-page {
+    padding: 28px 32px;
+  }
+
+  .reports-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .report-card.wide {
+    overflow-x: auto;
+  }
+}
